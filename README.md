@@ -26,11 +26,11 @@ The 30 years matter because mentoring a junior dev and directing an AI model req
 *What I'm reading — updated automatically from [blog.ALLCAPSJOE.com](https://blog.allcapsjoe.com)*
 
 <!-- READING_START -->
+- [The Digicam](https://blog.allcapsjoe.com/posts/20261129-1205/the-digicam_ls_be04e5d476eb.html) `2026-12-04`
+- [Home](https://blog.allcapsjoe.com/posts/20261129-1205/home_ls_f680755da12d.html) `2026-12-03`
 - [UI style guides](https://blog.allcapsjoe.com/posts/20261129-1205/ui-style-guides_ls_3eb58907878c.html) `2026-12-02`
 - [Operators&amp;hellip;](https://blog.allcapsjoe.com/posts/20261129-1205/operators-hellip_ls_ce573108935d.html) `2026-12-01`
 - [HorseBin](https://blog.allcapsjoe.com/posts/20261129-1205/horsebin_ls_e208b8a55e4a.html) `2026-12-01`
-- [Button Sounds — tactile SFX for your UI](https://blog.allcapsjoe.com/posts/20261122-1128/button-sounds-tactile-sfx-for-your-ui_ls_22e7de8cb400.html) `2026-11-28`
-- [Who’s Hacking With AI, and What They’re Using](https://blog.allcapsjoe.com/posts/20261122-1128/who-s-hacking-with-ai-and-what-they-re-u_ls_47824e3dc6a5.html) `2026-11-25`
 <!-- READING_END -->
 
 - [More...](https://blog.allcapsjoe.com)
